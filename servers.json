@@ -1,0 +1,10 @@
+{
+  "default_server": "office",
+  "servers": [
+    {
+      "name": "office",
+      "address": "vpn.company.com",
+      "type": "l2tp"
+    }
+  ]
+}
